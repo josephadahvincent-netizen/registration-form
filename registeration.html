@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>REGISTERATION</title>
+</head>
+<style>
+    body {background-color:darksalmon;}
+    </style>
+<body>
+    <form action="/submit-registration" method="POST">
+  <label for="full-name">Full Name:</label>
+  <input type="text" id="full-name" name="fullname" placeholder=" <!-- write your full name here --> " > <br> <br>
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" placeholder=" <!-- write your email here --> "> <br> <br>
+    <label for="phone-number">Phone Number:</label>
+    <input type="tel" id="phone-number" name="phone" placeholder=" <!-- write your phone number here --> "> <br> <br>
+    <label for="date of birth">Date of Birth:</label>
+    <input type="date" id="date-of-birth" name="d.o.b"> <br> <br>
+    <label for="gender">Gender:</label> 
+    <select id="gender" name="gender">
+        <option value="male">Male</option>
+        <option value="female">Female</option>
+        <option value="other">Other</option>
+    </select> <br> <br>
+    <label for="select your course">Select Your Course:</label>
+    <select id="course" name="course">
+        <option value="course1">Course 1</option>
+        <option value="course2">Course 2</option>
+        <option value="course3">Course 3</option>
+    </select> <br> <br>
+    <label for="upload your passport">Upload Your Passport:</label>
+    <input type="file" id="upload-your-passport" name="passport" accept="image/*"> <br> <br>
+    <label for="accept-terms">Accept our Terms and Conditions:
+        <input type="checkbox" id="accept-terms" name="accept-terms"> 
+        <a href="tandc.html" target="_blank">View Terms and Conditions</a> <br> <br>
+    </label>
+    <button type="submit">Submit Registration</button>
+</form>
+</body> 
+</html>
